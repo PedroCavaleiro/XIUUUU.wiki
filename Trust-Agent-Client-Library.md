@@ -5,3 +5,18 @@ All the complex operations are handled by this library so there's no need to per
 
 * .NET Core 2
 * Network Connection (to communicate with the server
+
+## Known bugs
+
+There are currently no known bugs, but the library wasn't fully tested.
+The entity retrieval and the key negotiation are working properly as are the events.
+All the exceptions have been tested and none was thrown unintentionally.
+
+Any bugs found please report them in the issues section of this repository.
+
+## Testing
+
+* This library was tested using the fully functional Trust Agent Server
+* This library was implemented to run a small program that did not handle all events nor exceptions, only handled the `Connected`, `Kicked`, `Entity`, `EntityListReceived` and `KeyReceived` events. The methods `AttemptConnect`, `RequestConnectedEntities`, `RequestKey` were tested
+* The Trust Agent Server was running on a macOS Mojave (10.14.1)
+* The library was tested on macOS Mojave (10.14.1) and Windows 10 (b1809)
