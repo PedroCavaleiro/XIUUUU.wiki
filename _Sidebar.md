@@ -1,6 +1,4 @@
-# Trust Agent Client Library
-
-[Trust Agent Client Library]
+# [TAClientLib](https://github.com/PedroCavaleiro/XIUUUU/wiki/Trust-Agent-Client-Library)
 
 * [TAClientLib Initialization](https://github.com/PedroCavaleiro/XIUUUU/wiki/TAClientLib---Initialization)
 * [TAClientLib - Handle all Events](https://github.com/PedroCavaleiro/XIUUUU/wiki/TAClientLib---Handle-all-Events)
