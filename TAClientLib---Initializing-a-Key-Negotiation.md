@@ -25,4 +25,5 @@ For the sender
     }
 
 For the receiver it's even easier, just handle the event.
-View the section **Handle all Events** to see how to handle the events.
+
+View the section [Handle all Events](https://github.com/PedroCavaleiro/XIUUUU/wiki/TAClientLib---Handle-all-Events) to see how to handle the events.
