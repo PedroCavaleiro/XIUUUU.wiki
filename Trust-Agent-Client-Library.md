@@ -12,7 +12,7 @@ All the complex operations are handled by this library so there's no need to per
 ## Requirements
 
 * .NET Core 2
-* Network Connection (to communicate with the server
+* Network Connection (to communicate with the server)
 
 ## Known bugs
 
